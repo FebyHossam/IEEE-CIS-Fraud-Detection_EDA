@@ -30,7 +30,7 @@ Analyze the data to understand **when, where, and how fraud occurs**, and suppor
 ## 📂 Dataset
 
 * **Source:** IEEE-CIS Fraud Detection — Kaggle
-* **Link:** https://www.kaggle.com/c/ieee-fraud-detection
+* **Link:**[ https://www.kaggle.com/c/ieee-fraud-detection](https://www.kaggle.com/competitions/ieee-fraud-detection)
 * **Size:** ~1GB
 
 | Feature      | Value   |
