@@ -60,7 +60,7 @@ ieee-fraud-detection/
 | NumPy             | Numerical operations    |
 | Matplotlib        | Visualization           |
 | Seaborn           | Advanced visualization  |
-| VS Code + Jupyter | Development environment |
+| VS Code  | Development environment |
 
 ---
 
