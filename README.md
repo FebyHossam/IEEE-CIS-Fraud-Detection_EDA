@@ -215,7 +215,7 @@ No single feature strongly explains fraud → behavior is complex and multi-fact
 
 ```bash
 # Clone the repository
-git clone https://github.com/FebyHossam/IEEE-CIS-Fraud-Detection_EDA/edit/main
+git clone https://github.com/FebyHossam/IEEE-CIS-Fraud-Detection_EDA
 # Install requirements
 pip install pandas numpy matplotlib seaborn jupyter
 
